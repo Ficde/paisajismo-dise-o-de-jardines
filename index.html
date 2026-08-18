@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Espacio de Repaso - MOD Concepto del diseño de espacios verdes</title>
+    <title>Espacio de Repaso - MOD Diseño de jardines – planificación y graficado</title>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -383,7 +383,7 @@
                 <img src="logo.png" alt="FICDE" class="logo-img" onerror="this.style.display='none'; document.getElementById('altLogo').style.display='block'">
                 <h2 id="altLogo" style="display:none; color:white; font-weight:800;">FICDE</h2>
             </div>
-            <div class="module-tag">Módulo: Concepto del diseño de espacios verdes</div>
+            <div class="module-tag">Módulo: Diseño de jardines – planificación y graficado</div>
         </header>
 
         <div id="selectionScreen">
@@ -399,25 +399,25 @@
                 <div class="block-card" onclick="startModule('sintesis')">
                     <div class="block-icon">🧠</div>
                     <div class="block-title">Síntesis</div>
-                    <div class="block-desc">Historia de los jardines, Percepción del espacio, Paisajismo y Urbanismo, Elementos de diseño.</div>
+                    <div class="block-desc">principios de diseño paisajístico, clasificación de maquinaria y fundamentos de representación gráfica bidimensional.</div>
                 </div>
 
                 <div class="block-card" onclick="startModule('analisis')">
                     <div class="block-icon">🔍</div>
                     <div class="block-title">Análisis Crítico</div>
-                    <div class="block-desc">Errores en diseño, problemas de percepción, desaciertos en estilos y fallas estructurales.</div>
+                    <div class="block-desc">Evaluación de costes, problemas de drenaje y compactación de suelos, dilemas de diseño entre masas y vacíos, y errores comunes en la selección de especies y materiales.</div>
                 </div>
 
                 <div class="block-card" onclick="startModule('escenarios')">
                     <div class="block-icon">🎬</div>
                     <div class="block-title">Escenarios</div>
-                    <div class="block-desc">Aplicación de estilos, decisiones de diseño en contextos reales y necesidades del cliente.</div>
+                    <div class="block-desc">Situaciones reales de siembra ante el clima, decisiones de mantenimiento de césped, resolución de vistas y microclimas, y planificación de espacios ergonómicos.</div>
                 </div>
 
                 <div class="block-card" onclick="startModule('practica')">
                     <div class="block-icon">⚡</div>
                     <div class="block-title">Práctica</div>
-                    <div class="block-desc">Procedimientos de análisis, técnicas de construcción de niveles, plantación y mantenimiento.</div>
+                    <div class="block-desc">Técnicas de medición en terreno (triangulación y ordenadas), dibujo a escala, elaboración del plano estructural y de plantación, y evaluación técnica de costes.</div>
                 </div>
             </div>
         </div>
@@ -522,132 +522,131 @@
             sintesis: [
                 {
                     type: 'text',
-                    badge: 'Historia de los Jardines',
-                    title: 'Etimología y orígenes',
-                    instruction: 'Relata el origen de la palabra "jardín" y su vinculación con la idea de un espacio sagrado en las civilizaciones antiguas.',
-                    tutor: 'Busca la raíz hebrea del término y los relatos religiosos .',
-                    explanation: 'La palabra deriva del hebreo <strong>gan</strong> (<strong>proteger</strong>) y su concepto se halla en la <strong>mitología</strong> como el <strong>paraíso</strong> prometido,.',
+                    badge: 'Marco Legal',
+                    title: 'Garantías del Hábitat',
+                    instruction: 'Describi el derecho fundamental relacionado con el entorno ambiental dentro de los planes de desarrollo humano integral.',
+                    tutor: 'Piense en la garantía legal que busca conciliar el bienestar humano con el equilibrio natural del entorno.',
+                    explanation: 'Los marcos normativos garantizan habitar en un ambiente <strong>saludable</strong> y <strong>ecológicamente</strong> equilibrado para mejorar la <strong>calidad</strong> de vida.',
                     validation: (raw) => {
                         const v = normalizar(raw);
-                        const roots = ['gan', 'proteg', 'parais', 'mitolog', 'palabr', 'deriv', 'hebre', 'concept', 'hall', 'prometid'];
+                        const roots = ['saludabl', 'ecologicament', 'calidad', 'marc', 'normativ', 'garantiz', 'habitar', 'ambient', 'equilibrad', 'mej'];
                         return roots.filter(r => v.includes(r)).length >= 2;
                     }
                 },
                 {
                     type: 'text',
-                    badge: 'Paisajismo y Urbanismo',
-                    title: 'Definición de Arquitectura Paisajista',
-                    instruction: 'Determina la definición de Arquitectura Paisajista propuesta por Garret Eckbo.',
-                    tutor: 'Enfócate en la relación que el ser humano establece con el entorno y las construcciones exteriores.',
-                    explanation: 'Eckbo la define como la parte del <strong>paisaje</strong> conformada por el <strong>hombre</strong> mediante relaciones entre <strong>estructuras</strong> y el contenido <strong>humano</strong>.',
+                    badge: 'Diseño del Paisaje',
+                    title: 'El principio de Unidad',
+                    instruction: 'Defini el concepto de unidad en la composición de un jardín.',
+                    tutor: 'Piensa en cómo se logra un estilo coherente mediante el uso de la vegetación.',
+                    explanation: 'La unidad se obtiene usando los <strong>componentes</strong> con un estilo <strong>consistente</strong> para lograr <strong>armonía</strong> en el esquema general.',
                     validation: (raw) => {
                         const v = normalizar(raw);
-                        const roots = ['paisaj', 'hombr', 'estructur', 'human', 'eckbo', 'defin', 'part', 'conformad', 'mediant', 'relac', 'contenid'];
+                        const roots = ['consistent', 'armoni', 'component', 'unidad', 'obtien', 'usand', 'estil', 'lograr', 'esquem', 'general'];
                         return roots.filter(r => v.includes(r)).length >= 2;
                     }
                 },
                 {
                     type: 'checklist',
-                    badge: 'Jardines de la Antigüedad',
-                    title: 'Innovaciones técnicas históricas',
-                    instruction: 'Identifica las características técnicas y elementos simbólicos correctos de los jardines de Babilonia, Egipto y Persia.',
+                    badge: 'Herramientas y Máquinas',
+                    title: 'Maquinaria para movimientos de suelo',
+                    instruction: 'Seleccionar las máquinas utilizadas para trabajos de relleno y emparejado de terrenos.',
                     items: [
-                        { text: 'Terrazas ajardinadas con sistemas de riego;', correct: true },
-                        { text: 'Conductos subterráneos llamados qanats;', correct: true },
-                        { text: 'Estructura axial con elementos rectangulares;', correct: true },
-                        { text: 'Uso exclusivo de huertos para alimento.', correct: false }
+                        { text: 'Pala excavadora', correct: true },
+                        { text: 'Motoniveladora', correct: true },
+                        { text: 'Tijera de podar', correct: false },
+                        { text: 'Topadora sobre orugas', correct: true }
                     ].sort(() => Math.random() - 0.5),
-                    tutor: 'Revisa los sistemas de transporte de agua persas y la organización de Tebas en Egipto.',
-                    explanation: 'Las terrazas irrigadas de Babilonia, los qanats persas y la estructura axial egipcia fueron hitos técnicos de la antigüedad,,'
+                    tutor: 'Identifique las "grandes máquinas" destinadas a dejar el terreno listo para la plantación.',
+                    explanation: 'Se emplean máquinas como la pala excavadora, la motoniveladora y la topadora para el movimiento de suelo.'
                 },
                 {
                     type: 'text',
-                    badge: 'Elementos de diseño',
-                    title: 'La línea recta en el paisaje',
-                    instruction: 'Explica el efecto visual que producen las líneas rectas en el diseño de un jardín.',
-                    tutor: 'Considera cómo los setos rectos o bordes de pavimentación influyen en la mirada del espectador.',
-                    explanation: 'Estas líneas sugieren un <strong>movimiento</strong> rápido y <strong>directo</strong>, permitiendo dirigir la <strong>atención</strong> hacia un <strong>punto focal</strong> determinado.',
+                    badge: 'Marco Legal',
+                    title: 'Ley de protección al arbolado urbano',
+                    instruction: 'Explica el objeto de la Ley Nº 4928/13 en el ámbito municipal.',
+                    tutor: 'Considera las acciones físicas que la ley regula sobre la cobertura vegetal urbana.',
+                    explanation: 'Esta ley regula la plantación, poda, tala y <strong>cuidado</strong> de los <strong>árboles</strong> en todos los <strong>municipios</strong> del país.',
                     validation: (raw) => {
                         const v = normalizar(raw);
-                        const roots = ['movimient', 'direct', 'atenc', 'punt', 'focal', 'line', 'sugier', 'rapid', 'permitiend', 'dirig', 'determinad'];
+                        const roots = ['cuidad', 'arbol', 'municipi', 'ley', 'regul', 'plantac', 'pod', 'tal', 'tod', 'pais'];
                         return roots.filter(r => v.includes(r)).length >= 2;
                     }
                 },
                 {
                     type: 'blanks',
-                    anyOrder: true,
-                    badge: 'Percepción del espacio',
-                    title: 'Dimensiones de la captación espacial',
-                    instruction: 'Completar la frase<br><br>La percepción espacial agrega a las tres dimensiones básicas de ___, ___ y ___ los elementos de ___ y ___.',
-                    blanks: ['largo', 'ancho', 'profundidad', 'tiempo', 'movimiento'],
-                    tutor: 'El espacio nunca es estático y se capta mediante el recorrido visual.',
-                    explanation: 'Además de largo, ancho y profundidad, la percepción del espacio incorpora necesariamente el tiempo y el movimiento del observador.'
+                    anyOrder: false,
+                    badge: 'Representación Gráfica',
+                    title: 'Conceptos de Graficación 2D',
+                    instruction: 'Completa la frase sobre los tipos de dibujos bidimensionales.<br><br>La _____ muestra el objeto desde arriba, mientras que el _____ deja visible el interior al eliminar parte de la envoltura.',
+                    blanks: ['planta', 'corte'],
+                    tutor: 'Son representaciones ideales que permiten tomar medidas con regla.',
+                    explanation: 'La <strong>planta</strong> ofrece una vista superior y el <strong>corte</strong> permite ver el interior de la representación.'
                 },
                 {
                     type: 'text',
-                    badge: 'Elementos de diseño',
-                    title: 'Propiedades del agua',
-                    instruction: 'Describe las capacidades sensoriales y visuales que aporta el agua cuando se encuentra en estado de quietud.',
-                    tutor: 'Piensa en el efecto espejo y la atmósfera que se genera en estanques o espejos de agua.',
-                    explanation: 'El agua tiene una capacidad <strong>hipnótica</strong>; cuando está quieta, <strong>refleja</strong> la <strong>luz</strong> aportando una atmósfera de <strong>tranquilidad</strong>,.',
+                    badge: 'El Césped',
+                    title: 'Características de la Grama Brasilera',
+                    instruction: 'Describi las propiedades ornamentales y de resistencia de la Grama Bahiana.',
+                    tutor: 'Piensa en su capacidad para soportar el tránsito y su formación densa.',
+                    explanation: 'Es un césped <strong>resistente</strong> de color verde <strong>brillante</strong> que forma una <strong>alfombra</strong> ornamental muy densa.',
                     validation: (raw) => {
                         const v = normalizar(raw);
-                        const roots = ['hipnotic', 'reflej', 'luz', 'tranquilid', 'agu', 'tien', 'capacidad', 'quiet', 'aportand', 'atmosfer'];
+                        const roots = ['brillant', 'alfombr', 'resistent', 'cesped', 'color', 'verd', 'form', 'ornamental', 'muy', 'dens'];
                         return roots.filter(r => v.includes(r)).length >= 2;
                     }
                 },
                 {
                     type: 'checklist',
-                    badge: 'Elementos de diseño',
-                    title: 'Opciones de cambios de nivel',
-                    instruction: 'Selecciona los elementos arquitectónicos o naturales que permiten generar variaciones de altura en un terreno llano.',
+                    badge: 'Formas de Ejecución',
+                    title: 'Técnicas de siembra manual',
+                    instruction: 'Identificar los tipos de siembra que se realizan de forma manual.',
                     items: [
-                        { text: 'Escalones', correct: true },
-                        { text: 'Rampas', correct: true },
-                        { text: 'Taludes', correct: true },
-                        { text: 'Mobiliario decorativo', correct: false },
-                        { text: 'Elevaciones', correct: true }
+                        { text: 'Siembra a voleo', correct: true },
+                        { text: 'Siembra de precisión', correct: false },
+                        { text: 'Siembra en hoyos', correct: true },
+                        { text: 'Siembra a tresbolillo', correct: true }
                     ].sort(() => Math.random() - 0.5),
-                    tutor: 'Busca los componentes mencionados para añadir interés visual y definir zonas mediante el modelado de tierra.',
-                    explanation: 'El uso de escalones, rampas, taludes y elevaciones permite definir niveles y aportar dinamismo visual a un jardín,'
+                    tutor: 'Excluya la técnica que requiere necesariamente de maquinaria calibrada.',
+                    explanation: 'Las técnicas manuales incluyen la siembra a <strong>voleo</strong>, en <strong>hoyos</strong> y a <strong>tresbolillo</strong> para organizar el espacio.'
                 },
                 {
                     type: 'text',
-                    badge: 'Elementos de diseño',
-                    title: 'Influencia de la distancia en la textura',
-                    instruction: 'Detalla cómo se modifica la percepción de la textura vegetal según la ubicación del observador.',
-                    tutor: 'Considera qué ocurre con el detalle de las hojas cuando nos alejamos significativamente de la planta.',
-                    explanation: 'La percepción depende del <strong>observador</strong>; en vistas lejanas, la <strong>masa</strong> es la característica <strong>dominante</strong> y se pierde la <strong>finura</strong>.',
+                    badge: 'Instrumental de Dibujo',
+                    title: 'Uso del Escalímetro',
+                    instruction: 'Explica la función del escalímetro en el dibujo técnico de jardines.',
+                    tutor: 'Es una regla con múltiples caras que ayuda a extrapolar dimensiones.',
+                    explanation: 'El escalímetro <strong>facilita</strong> el uso de diversas <strong>escalas</strong> y es indispensable para una <strong>medición</strong> precisa.',
                     validation: (raw) => {
                         const v = normalizar(raw);
-                        const roots = ['observad', 'mas', 'dominant', 'finur', 'percepc', 'depend', 'vist', 'lejan', 'caracteristic', 'pierd'];
+                        const roots = ['escal', 'facilit', 'medici', 'escalimetr', 'us', 'divers', 'indispensabl', 'precis', 'dibuj', 'tecnic'];
                         return roots.filter(r => v.includes(r)).length >= 2;
                     }
                 },
                 {
                     type: 'traffic',
-                    badge: 'Percepción del espacio',
-                    title: 'Factores y principios perceptivos',
-                    instruction: 'Marca afirmaciones correctas',
+                    badge: 'Herramientas Informáticas',
+                    title: 'Software especializado en paisajismo',
+                    instruction: 'Marca afirmaciones correctas sobre programas de diseño.',
                     items: [
-                        { text: 'La captación de un objeto es subjetiva y pertenece a nuestra historia personal.', color: 'green' },
-                        { text: 'Nuestros sentidos son excitados por estímulos externos que varían el centro de atención.', color: 'green' },
-                        { text: 'Los elementos más grandes en el paisaje siempre parecen estar más alejados.', color: 'red' },
-                        { text: 'Los elementos claros sobre fondo oscuro parecen contraerse visualmente.', color: 'red' }
+                        { text: 'AutoLANDSCAPE permite generar listas automáticas de cuantificación de ítems.', color: 'green' },
+                        { text: 'VisualPLAN requiere obligatoriamente el uso de archivos CAD para funcionar.', color: 'red' },
+                        { text: 'PhotoLANDSCAPE se basa en la técnica de fotomontaje para visualizar proyectos.', color: 'green' },
+                        { text: 'SketchUp es un programa de modelado en tres dimensiones basado en caras.', color: 'green' }
                     ].sort(() => Math.random() - 0.5),
-                    tutor: 'Revisa los conceptos de subjetividad, estímulos y las leyes de la percepción visual.',
-                    explanation: 'La percepción es un fenómeno subjetivo condicionado por la historia personal, estímulos externos y principios visuales como el tamaño,,'
+                    tutor: 'Diferencie entre programas de diseño técnico (CAD) y herramientas de presentación visual.',
+                    explanation: 'Existen softwares como AutoLANDSCAPE para cuantificación técnica y PhotoLANDSCAPE para presentaciones mediante fotomontajes.'
                 },
                 {
                     type: 'text',
-                    badge: 'Paisajismo y Urbanismo',
-                    title: 'Objeto del Urbanismo',
-                    instruction: 'Define qué es el urbanismo y cuál es su instrumento fundamental de estudio.',
-                    tutor: 'El término proviene del vocablo latino para "ciudad".',
-                    explanation: 'Derivado de <strong>urbus</strong>, el urbanismo se especializa en la <strong>planificación</strong> y <strong>ordenamiento</strong> de ciudades usando la <strong>geografía urbana</strong>.',
+                    badge: 'Diseño según John Brookes',
+                    title: 'El concepto de Modelo',
+                    instruction: 'Defini qué es un modelo en el diseño de jardines y su relación con el entorno.',
+                    tutor: 'Considera que el diseño debe dialogar con la estructura arquitectónica existente.',
+                    explanation: 'El modelo debe ser <strong>proporcional</strong> a la <strong>casa</strong> y su entorno, enfrentando <strong>limitaciones</strong> técnicas y estéticas.',
                     validation: (raw) => {
                         const v = normalizar(raw);
-                        const roots = ['urbus', 'planificac', 'ordenamient', 'geograf', 'urban', 'derivad', 'especializ', 'ciudad', 'usand', 'instrument'];
+                        const roots = ['proporcional', 'cas', 'limitac', 'model', 'deb', 'ser', 'entorn', 'enfrentand', 'tecnic', 'estetic'];
                         return roots.filter(r => v.includes(r)).length >= 2;
                     }
                 }
@@ -655,131 +654,131 @@
             analisis: [
                 {
                     type: 'text',
-                    badge: 'Fondo y Figura',
-                    title: 'El error de posición',
-                    instruction: 'Analiza por qué un arbusto pierde su papel protagónico cuando no se ubica en el centro del espacio .',
-                    tutor: 'Observa cómo el marco que ofrece el entorno influye en la relevancia visual del objeto.',
-                    explanation: 'Un <strong>arbusto</strong> en el <strong>centro</strong> destaca como figura principal gracias al <strong>marco</strong> que el <strong>fondo</strong> le proporciona.',
+                    badge: 'Costes de Construcción',
+                    title: 'Error en la estimación del presupuesto',
+                    instruction: 'Analiza por qué basar el diseño únicamente en bocetos sin escala puede acarrear problemas financieros graves.',
+                    tutor: 'Considere la relación entre un plano exacto y la compra de suministros para la obra.',
+                    explanation: 'Sin un plano a escala se corre el riesgo de sufrir una <strong>pérdida</strong> de dinero al no realizar un <strong>cálculo</strong> preciso de los <strong>materiales</strong>.',
                     validation: (raw) => {
                         const v = normalizar(raw);
-                        const roots = ['arbust', 'centr', 'marc', 'fond', 'destac', 'figur', 'principal', 'graci', 'proporcion', 'papel'];
+                        const roots = ['perdid', 'material', 'calcul', 'plan', 'escal', 'corr', 'riesg', 'sufrir', 'diner', 'precis'];
                         return roots.filter(r => v.includes(r)).length >= 2;
                     }
                 },
                 {
                     type: 'text',
-                    badge: 'Estilos de Jardines',
-                    title: 'Incompatibilidad arquitectónica',
-                    instruction: 'Explica por qué una casa moderna de fachada asimétrica suele presentar problemas al intentar integrarle un jardín estrictamente formal.',
-                    tutor: 'Considera la relación necesaria entre las líneas de la edificación y la regularidad del diseño vegetal.',
-                    explanation: 'Una <strong>casa moderna</strong> sin líneas marcadas requiere un diseño <strong>asimétrico</strong>, ya que el estilo <strong>formal</strong> exige una arquitectura clásica.',
+                    badge: 'Análisis del Terreno',
+                    title: 'Problemas de compactación del suelo',
+                    instruction: 'Explica las causas por las cuales el suelo pierde su capacidad de absorción tras un proceso de construcción.',
+                    tutor: 'Piense en el impacto físico de los vehículos pesados sobre la superficie del jardín.',
+                    explanation: 'El uso de <strong>maquinaria</strong> pesada crea una masa <strong>compacta</strong> que dificulta el <strong>drenaje</strong> natural del agua en el terreno.',
                     validation: (raw) => {
                         const v = normalizar(raw);
-                        const roots = ['cas', 'modern', 'formal', 'asimetric', 'sin', 'line', 'marcad', 'requier', 'disen', 'estil', 'exig', 'arquitectur'];
+                        const roots = ['maquinari', 'compact', 'drenaj', 'us', 'pesad', 'crea', 'mas', 'dificult', 'natural', 'agu', 'terren'];
                         return roots.filter(r => v.includes(r)).length >= 2;
                     }
                 },
                 {
                     type: 'checklist',
-                    badge: 'Percepción del Espacio',
-                    title: 'Causas de falla en la tensión espacial',
-                    instruction: 'Identifica los factores que impiden la reconstrucción virtual de una figura mediante la tensión espacial.',
+                    badge: 'Elección de Especies',
+                    title: 'Consecuencias de una mala planificación',
+                    instruction: 'Identifica los efectos negativos de no realizar un diseño cuidadoso adaptado a las necesidades individuales.',
                     items: [
-                        { text: 'El ángulo visual supera los 40°;', correct: true },
-                        { text: 'La distancia del observador es insuficiente;', correct: true },
-                        { text: 'Los puntos están demasiado alejados entre sí;', correct: true },
-                        { text: 'El uso de líneas curvas en lugar de rectas.', correct: false }
+                        { text: 'Plantas inútiles', correct: true },
+                        { text: 'Jardín difícil de mantener', correct: true },
+                        { text: 'Ahorro significativo de espacio', correct: false },
+                        { text: 'Resultado poco satisfactorio', correct: true }
                     ].sort(() => Math.random() - 0.5),
-                    tutor: 'Revisa la relación entre el ángulo visual humano y la ubicación de las figuras separadas.',
-                    explanation: 'Si el <strong>ángulo</strong> visual excede los 40°, el <strong>observador</strong> no capta los <strong>puntos</strong> simultáneamente, anulando la tensión espacial.'
+                    tutor: 'Revisa qué sucede cuando se ignoran las características y contornos del terreno.',
+                    explanation: 'Una mala planificación resulta en el uso de <strong>plantas</strong> inútiles y genera un jardín <strong>difícil</strong> de mantener y poco <strong>satisfactorio</strong>.'
                 },
                 {
                     type: 'text',
-                    badge: 'Elementos de Diseño',
-                    title: 'El problema de las avenidas sin remate',
-                    instruction: 'Describe el efecto negativo de diseñar una avenida arbolada que no posee un punto focal en su extremo.',
-                    tutor: 'Piensa en la necesidad visual de detener el movimiento rápido que sugieren las líneas paralelas.',
-                    explanation: 'Las <strong>avenidas</strong> generan una <strong>tensión</strong> direccional tan fuerte que exigen un elemento <strong>escultural</strong> como <strong>punto final</strong>.',
+                    badge: 'Principios Estéticos',
+                    title: 'Interpretación de Masas y Vacíos',
+                    instruction: 'Argumenta la importancia de equilibrar las zonas abiertas con las estructuras vegetales para lograr la armonía.',
+                    tutor: 'Piensa en la relación visual que debe existir entre las plantas y los espacios libres.',
+                    explanation: 'Para conseguir la <strong>armonía</strong>, el diseñador debe equilibrar correctamente las <strong>masas</strong> vegetales con los <strong>vacíos</strong> del jardín.',
                     validation: (raw) => {
                         const v = normalizar(raw);
-                        const roots = ['avenid', 'tens', 'punt', 'final', 'escultural', 'gener', 'direccion', 'fuert', 'exig', 'element'];
+                        const roots = ['mas', 'vaci', 'armoni', 'conseguir', 'disenad', 'deb', 'equilibrar', 'correctament', 'vegetal', 'jardin'];
                         return roots.filter(r => v.includes(r)).length >= 2;
                     }
                 },
                 {
                     type: 'blanks',
                     anyOrder: false,
-                    badge: 'Principios de la Percepción',
-                    title: 'Errores en la organización visual',
-                    instruction: 'Completar la frase<br><br>El incumplimiento de la Ley de ___ ocurre cuando elementos de distinto ___, ___ y ___ se dispersan sin lograr agruparse visualmente.',
-                    blanks: ['Identidad y semejanza', 'tamaño', 'color', 'orma.'],
-                    tutor: 'Esta ley explica por qué tendemos a ver conjuntos en lugar de partes aisladas.',
-                    explanation: 'La Ley de <strong>Identidad y semejanza</strong> falla si el <strong>tamaño</strong>, <strong>color</strong> y <strong>forma</strong> no permiten la agrupación visual.'
+                    badge: 'Integración Arquitectónica',
+                    title: 'El uso de la cuadrícula',
+                    instruction: 'Completar la frase sobre la relación proporcional entre la vivienda y el paisaje.<br><br>Si el diseñador utiliza el mismo _____ que el arquitecto, la casa y el jardín _____ muy bien juntos.',
+                    blanks: ['módulo', 'encajarán'],
+                    tutor: 'Busca el concepto de unidad espacial basado en las dimensiones de las habitaciones de la casa.',
+                    explanation: 'Planificar el jardín con el mismo <strong>módulo</strong> arquitectónico permite que ambos espacios <strong>encajen</strong> con una proporción adecuada,.'
                 },
                 {
                     type: 'text',
-                    badge: 'Elementos de Diseño',
-                    title: 'Pérdida de detalle en la textura',
-                    instruction: 'Determina por qué la finura de una hoja deja de ser un factor de diseño relevante en vistas lejanas.',
-                    tutor: 'Evalúa cómo el ojo humano simplifica los componentes vegetales a medida que se aleja.',
-                    explanation: 'La <strong>textura</strong> varía con la <strong>distancia</strong>; en vistas lejanas, la <strong>masa</strong> total es la característica <strong>dominante</strong>.',
+                    badge: 'Limitaciones de Diseño',
+                    title: 'Dilemas en la creación del modelo',
+                    instruction: 'Describir a qué tipo de restricciones físicas y estéticas se enfrenta un proyectista al iniciar un modelo.',
+                    tutor: 'No solo se trata de gustos personales, sino de la configuración real del predio.',
+                    explanation: 'Los modelos suelen topar con <strong>limitaciones</strong> como <strong>esquinas</strong> incómodas o coacciones <strong>estéticas</strong> proporcionales al lugar,.',
                     validation: (raw) => {
                         const v = normalizar(raw);
-                        const roots = ['textur', 'distanc', 'mas', 'dominant', 'vari', 'vist', 'lejan', 'total', 'caracteristic', 'detall'];
+                        const roots = ['limitac', 'esquin', 'estetic', 'model', 'suel', 'topar', 'incomod', 'coaccions', 'proporcional', 'lugar'];
                         return roots.filter(r => v.includes(r)).length >= 2;
                     }
                 },
                 {
                     type: 'checklist',
-                    badge: 'Límites y Cercados',
-                    title: 'Consecuencias de muros intimidantes',
-                    instruction: 'Selecciona las características de un muro perimetral mal concebido que genera una sensación negativa en el jardín.',
+                    badge: 'Selección de Materiales',
+                    title: 'Análisis de costes de pavimentación',
+                    instruction: 'Selecciona los materiales que representan un gasto mayor para el presupuesto de obra según su naturaleza.',
                     items: [
-                        { text: 'Apariencia limitante e intimidante;', correct: true },
-                        { text: 'Falta de esquemas internos de plantación;', correct: true },
-                        { text: 'Exceso de arbustos que ocultan la estructura;', correct: false },
-                        { text: 'Creación de pantallas internas.', correct: false }
+                        { text: 'Granito pulido', correct: true },
+                        { text: 'Losetas de hormigón', correct: false },
+                        { text: 'Piedra natural', correct: true },
+                        { text: 'Asfalto', correct: false }
                     ].sort(() => Math.random() - 0.5),
-                    tutor: 'El diseño debe mitigar la sensación de encierro mediante capas vegetales.',
-                    explanation: 'Los <strong>muros</strong> sin un <strong>esquema</strong> vegetal interno resultan <strong>intimidantes</strong> y acentúan la apariencia <strong>limitante</strong> del perímetro.'
+                    tutor: 'Recuerda la regla general que compara materiales naturales con aquellos construidos por el hombre.',
+                    explanation: 'Los materiales <strong>naturales</strong>, como el <strong>granito</strong> o la <strong>piedra</strong>, presentan un coste superior a los elementos construidos.'
                 },
                 {
                     type: 'text',
-                    badge: 'Tipos de Jardines',
-                    title: 'Desacierto en el uso de especies exóticas',
-                    instruction: 'Analiza el error estético de colocar múltiples ejemplares exóticos de forma salpicada en un jardín permanente.',
-                    tutor: 'Considera el concepto de "muestrario" frente a la imitación de la naturaleza.',
-                    explanation: 'Los ejemplares <strong>exóticos</strong> deben situarse en un <strong>lugar</strong> preferencial para no convertir el jardín en un <strong>muestrario</strong> poco natural.',
+                    badge: 'Condiciones Ambientales',
+                    title: 'El problema de las heladas de bolsillo',
+                    instruction: 'Analiza cómo la altitud y la forma del terreno influyen en la creación de microclimas perjudiciales.',
+                    tutor: 'Piensa en el movimiento del aire frío hacia las zonas de menor nivel en el jardín.',
+                    explanation: 'Las <strong>heladas</strong> de bolsillo ocurren cuando el hielo baja por las <strong>laderas</strong> y se <strong>acumula</strong> en las depresiones.',
                     validation: (raw) => {
                         const v = normalizar(raw);
-                        const roots = ['exotic', 'lugar', 'imponent', 'muestrari', 'ejemplar', 'deb', 'situars', 'preferencial', 'convertir', 'jardin', 'natural'];
+                        const roots = ['helad', 'lader', 'acumul', 'bolsill', 'ocurr', 'hiel', 'baj', 'depresi', 'terren', 'frio'];
                         return roots.filter(r => v.includes(r)).length >= 2;
                     }
                 },
                 {
                     type: 'traffic',
-                    badge: 'Estilos de Jardines',
-                    title: 'Interpretación del Feng Shui',
-                    instruction: 'Marca afirmaciones correctas sobre el uso de elementos en este estilo.',
+                    badge: 'Funcionalidad del Espacio',
+                    title: 'Decisiones sobre la ergonomía del jardín',
+                    instruction: 'Marca afirmaciones correctas sobre el diseño de zonas funcionales.',
                     items: [
-                        { text: 'El Feng Shui huye del exceso de detalles y de la ostentación.', color: 'green' },
-                        { text: 'El sector sur del jardín corresponde siempre al elemento Agua.', color: 'red' },
-                        { text: 'Este estilo utiliza preferentemente formas circulares u ondulares.', color: 'green' },
-                        { text: 'El metal mayor se ubica exclusivamente en el sector este.', color: 'red' }
+                        { text: 'Los senderos estrechos dificultan el paso de una carretilla de mantenimiento.', color: 'green' },
+                        { text: 'La terraza debe ser lo suficientemente grande para permitir el movimiento de sillas.', color: 'green' },
+                        { text: 'Los márgenes estrechos facilitan la hidratación de las plantas.', color: 'red' },
+                        { text: 'El acceso a la pila de compost debe ser directo sin pisar el césped.', color: 'green' }
                     ].sort(() => Math.random() - 0.5),
-                    tutor: 'Revisa la correspondencia entre los puntos cardinales y los elementos.',
-                    explanation: 'El <strong>Feng Shui</strong> evita la <strong>ostentación</strong> y utiliza formas <strong>ondulares</strong>, asignando el elemento Fuego al sector sur.'
+                    tutor: 'Evalúe si cada espacio realiza realmente la función para la cual fue ideado ergonómicamente.',
+                    explanation: 'El diseño debe garantizar que los <strong>senderos</strong> y la <strong>terraza</strong> sean funcionales y no dañen el <strong>césped</strong>.'
                 },
                 {
                     type: 'text',
-                    badge: 'Tipos de Jardines',
-                    title: 'El problema del jardín fugaz en invierno',
-                    instruction: 'Explica qué sucede visualmente en un jardín fugaz cuando termina la época de floración si no ha sido bien diseñado.',
-                    tutor: 'Observa qué queda en el espacio cuando la planta cumple su ciclo de vida.',
-                    explanation: 'En el jardín <strong>fugaz</strong>, al morir la <strong>flor</strong>, pueden quedar manchas de <strong>tierra</strong> si no hay un <strong>mantenimiento</strong> constante.',
+                    badge: 'Esquemas de Plantación',
+                    title: 'Error por ambición excesiva',
+                    instruction: 'Resumir por qué los diseños sobrecargados de especies distintas suelen fallar estéticamente.',
+                    tutor: 'Considere la importancia de la sencillez frente a la cantidad de variedades botánicas.',
+                    explanation: 'La falta de <strong>armonía</strong> suele derivar de una <strong>ambición</strong> excesiva; es preferible usar modelos de plantas <strong>repetidos</strong>.',
                     validation: (raw) => {
                         const v = normalizar(raw);
-                        const roots = ['fugaz', 'flor', 'tierr', 'mantenimient', 'jardin', 'morir', 'pued', 'quedar', 'manch', 'constant'];
+                        const roots = ['ambic', 'armoni', 'repetid', 'falt', 'suel', 'derivar', 'excesiv', 'preferibl', 'usar', 'model', 'plant'];
                         return roots.filter(r => v.includes(r)).length >= 2;
                     }
                 }
@@ -787,272 +786,274 @@
             escenarios: [
                 {
                     type: 'text',
-                    badge: 'Estilo Rústico',
-                    title: 'Contexto geológico local',
-                    instruction: 'Un cliente desea un jardín en una zona de montaña con abundancia de piedra laja local. Describe cómo aplicarías el estilo rústico en este escenario.',
-                    tutor: 'Recuerda que este estilo se determina por el uso histórico de la tierra y los elementos autóctonos.',
-                    explanation: 'El estilo <strong>rústico</strong> debe usar la <strong>geología</strong> de la región empleando <strong>materiales</strong> de origen <strong>local</strong> para armonizar.',
+                    badge: 'Siembra en Climas Adversos',
+                    title: 'Protección de Semillas Delicadas',
+                    instruction: 'Determina la técnica adecuada para proteger semillas de condiciones meteorológicas poco propicias.',
+                    tutor: 'Enfócate en el método que permite controlar el crecimiento inicial antes del trasplante.',
+                    explanation: 'Se utiliza la siembra en <strong>semilleros</strong> para <strong>proteger</strong> las semillas y aumentar las probabilidades de <strong>germinación</strong>.',
                     validation: (raw) => {
                         const v = normalizar(raw);
-                        const roots = ['rustic', 'geolog', 'material', 'local', 'estil', 'deb', 'usar', 'regi', 'empleand', 'orig', 'armoniz'];
+                        const roots = ['semiller', 'proteg', 'germinac', 'utiliz', 'siembr', 'semill', 'aumentar', 'probabilid', 'condic', 'tecnic'];
                         return roots.filter(r => v.includes(r)).length >= 2;
                     }
                 },
                 {
                     type: 'traffic',
-                    badge: 'Estilo Formal vs. Cottage',
-                    title: 'Elección según la conducta del usuario',
-                    instruction: 'Marca las decisiones correctas ante un usuario que busca un espacio para la contemplación visual estática.',
+                    badge: 'Mantenimiento de Áreas Verdes',
+                    title: 'Elección de Césped para Alto Tránsito',
+                    instruction: 'Marca afirmaciones correctas sobre el uso de Grama Brasilera en jardines con mascotas.',
                     items: [
-                        { text: 'Se recomienda un jardín formal como regalo visual más que espacio activo.', color: 'green' },
-                        { text: 'El jardín de casa de campo es ideal por su profusión laxa e informal.', color: 'red' },
-                        { text: 'El estilo formal es compatible con el movimiento rápido y el juego.', color: 'red' },
-                        { text: 'La formalidad se puede lograr con simetría simple en la entrada.', color: 'green' }
+                        { text: 'Es una variedad agresiva que dificulta el desarrollo de malezas.', color: 'green' },
+                        { text: 'Requiere fertilización frecuente en épocas de calor y humedad.', color: 'red' },
+                        { text: 'Es un césped resistente que soporta el tránsito de personas y animales.', color: 'green' },
+                        { text: 'Carece de capacidad de recuperación ante daños eventuales.', color: 'red' }
                     ].sort(() => Math.random() - 0.5),
-                    tutor: 'Compara la función del jardín formal frente a la del jardín de casa de campo.',
-                    explanation: 'El jardín <strong>formal</strong> se concibe como un <strong>regalo</strong> visual estático basado en la <strong>simetría</strong> y el clasicismo.'
+                    tutor: 'Evalúe la resistencia y el comportamiento invasivo de la especie frente a las malezas.',
+                    explanation: 'La Grama Brasilera es <strong>resistente</strong> al tránsito y su trama cerrada evita el crecimiento de <strong>malezas</strong>.'
                 },
                 {
                     type: 'text',
-                    badge: 'Estilo Mediterráneo',
-                    title: 'Manejo de la luz y la sombra',
-                    instruction: 'En un escenario de clima cálido y sol intenso, describe cómo utilizarías los muros y la vegetación para crear efectos espectaculares.',
-                    tutor: 'Busca cómo influye la luz solar fuerte en las divisiones visuales del espacio.',
-                    explanation: 'Los <strong>muros</strong> crean sombras oscuras cuya <strong>transición</strong> desde el pleno sol genera una sensación <strong>espectacular</strong>.',
+                    badge: 'Gestión del Entorno Visual',
+                    title: 'Resolución de Vistas Desagradables',
+                    instruction: 'Explica cómo actuar ante un elemento visual molesto como el garaje de un vecino.',
+                    tutor: 'Piensa en el uso de elementos físicos o vegetales para desviar la atención del observador.',
+                    explanation: 'Se debe realizar un <strong>análisis</strong> de las vistas para instalar elementos de <strong>protección</strong> que permitan <strong>ocultar</strong> objetos desagradables.',
                     validation: (raw) => {
                         const v = normalizar(raw);
-                        const roots = ['sombr', 'mur', 'transic', 'espectacular', 'crean', 'oscur', 'desd', 'plen', 'sol', 'gener', 'sensac'];
+                        const roots = ['analis', 'protecc', 'ocultar', 'deb', 'realizar', 'vist', 'instalar', 'element', 'permitan', 'objet', 'desagradabl'];
                         return roots.filter(r => v.includes(r)).length >= 2;
                     }
                 },
                 {
                     type: 'checklist',
-                    badge: 'Estilo Japonés',
-                    title: 'Elementos para un espacio de meditación',
-                    instruction: 'Un cliente solicita un rincón de quietud absoluta. Selecciona los componentes esenciales que no pueden faltar según los principios japoneses.',
+                    badge: 'Planificación del Espacio',
+                    title: 'Componentes Estructurales del Jardín Familiar',
+                    instruction: 'Selecciona los elementos estructurales que deben marcarse al planificar un proyecto integral.',
                     items: [
-                        { text: 'Combinación de rocas y arena;', correct: true },
-                        { text: 'Musgo como especie cobertora;', correct: true },
-                        { text: 'Flores de colores brillantes y variados;', correct: false },
-                        { text: 'Uso de bambú en cañadas de agua.', correct: true }
+                        { text: 'Área de compost', correct: true },
+                        { text: 'Cenadores', correct: true },
+                        { text: 'Macizos elevados', correct: true },
+                        { text: 'Herramientas manuales de poda', correct: false }
                     ].sort(() => Math.random() - 0.5),
-                    tutor: 'Enfócate en la simplicidad y el simbolismo religioso de la naturaleza recreada.',
-                    explanation: 'El jardín <strong>japonés</strong> utiliza <strong>rocas</strong>, <strong>musgo</strong> y cañadas de <strong>bambú</strong> para alcanzar la quietud y meditación.'
+                    tutor: 'Identifica aquellos objetos que forman parte de la arquitectura fija del jardín.',
+                    explanation: 'El plano debe incluir el <strong>área de compost</strong>, <strong>cenadores</strong> y <strong>macizos elevados</strong> según las necesidades estructurales.'
                 },
                 {
                     type: 'text',
-                    badge: 'Estilo Tropical',
-                    title: 'Simulación de áreas selváticas',
-                    instruction: 'Ante un encargo en una zona de alta humedad constante, explica cómo organizarías la vegetación para lograr el efecto deseado.',
-                    tutor: 'Considera el tamaño de las hojas y la frecuencia de la poda.',
-                    explanation: 'El jardín <strong>tropical</strong> requiere vegetación <strong>abundante</strong> y <strong>hojas</strong> grandes que simulen el <strong>desorden</strong> de la selva.',
+                    badge: 'Microclimas del Terreno',
+                    title: 'Manejo de Heladas en Pendientes',
+                    instruction: 'Describi la decisión de diseño ante la presencia de heladas "de bolsillo" en una ladera.',
+                    tutor: 'Considera el movimiento natural del aire frío hacia las zonas de menor nivel.',
+                    explanation: 'En las <strong>laderas</strong> donde el hielo se <strong>acumula</strong>, se debe optar por introducir plantas más <strong>resistentes</strong>.',
                     validation: (raw) => {
                         const v = normalizar(raw);
-                        const roots = ['tropical', 'abundant', 'hoj', 'desord', 'jardin', 'requier', 'vegetac', 'grand', 'simul', 'selv'];
+                        const roots = ['lader', 'acumul', 'resistent', 'hiel', 'deb', 'optar', 'introducir', 'plant', 'mas', 'pendient'];
                         return roots.filter(r => v.includes(r)).length >= 2;
                     }
                 },
                 {
                     type: 'traffic',
-                    badge: 'Estilo Culinario y de Hierbas',
-                    title: 'Organización del huerto ornamental',
-                    instruction: 'Marca afirmaciones correctas para un diseño que combine estética y producción.',
+                    badge: 'Técnicas de Relevamiento',
+                    title: 'Localización de Árboles Aislados',
+                    instruction: 'Marca afirmaciones correctas sobre el uso de la triangulación en el terreno.',
                     items: [
-                        { text: 'Las hortalizas deben ocultarse siempre en el rincón más alejado.', color: 'red' },
-                        { text: 'Se pueden usar frutales en espalderas para dividir sectores.', color: 'green' },
-                        { text: 'Las flores comestibles como caléndulas son parte integral del diseño.', color: 'green' },
-                        { text: 'El jardín culinario requiere un uso intensivo de químicos modernos.', color: 'red' }
+                        { text: 'Permite localizar de forma precisa elementos situados a distancia de las líneas base.', color: 'green' },
+                        { text: 'Se basa en medir el objeto desde un único punto fijo de la casa.', color: 'red' },
+                        { text: 'El punto donde se cortan dos arcos indica la posición del objeto.', color: 'green' },
+                        { text: 'Es una técnica obsoleta que ha sido reemplazada por el dibujo a mano alzada.', color: 'red' }
                     ].sort(() => Math.random() - 0.5),
-                    tutor: 'Revisa la técnica francesa de crecimiento conjunto y la accesibilidad de las hierbas.',
-                    explanation: 'El diseño <strong>culinario</strong> utiliza <strong>frutales</strong> y <strong>flores</strong> comestibles para integrar la productividad al esquema ornamental.'
+                    tutor: 'Utiliza puntos conocidos para triangular y fijar la posición de objetos libres.',
+                    explanation: 'La <strong>triangulación</strong> usa puntos conocidos para localizar <strong>elementos</strong> de posición libre mediante la intersección de <strong>medidas</strong>.'
                 },
                 {
                     type: 'text',
-                    badge: 'Estilo Contemporáneo',
-                    title: 'Innovación en materiales',
-                    instruction: 'Para un cliente con un estilo de vida vanguardista, menciona qué materiales no convencionales podrías proponer para los suelos y cercas.',
-                    tutor: 'Este estilo abraza la filosofía de una forma de arte en constante cambio.',
-                    explanation: 'El estilo <strong>contemporáneo</strong> emplea <strong>plástico</strong>, <strong>poliéster</strong> y un uso avanzado de la <strong>iluminación</strong> con fibra óptica.',
+                    badge: 'Sanidad del Suelo',
+                    title: 'Recuperación de Terrenos Post-Construcción',
+                    instruction: 'Indica la acción correctiva cuando la maquinaria pesada ha dañado el drenaje del terreno.',
+                    tutor: 'El suelo compactado requiere una intervención física para recuperar su porosidad.',
+                    explanation: 'Se debe <strong>remover</strong> la tierra y volver a <strong>allanar</strong> para solucionar problemas de <strong>drenaje</strong> por compactación.',
                     validation: (raw) => {
                         const v = normalizar(raw);
-                        const roots = ['contemporane', 'plastic', 'poliester', 'iluminac', 'estil', 'emplea', 'us', 'avanzad', 'fibr', 'optic'];
+                        const roots = ['remover', 'allanar', 'drenaj', 'deb', 'tierr', 'volv', 'solucionar', 'problem', 'compactac', 'suel'];
                         return roots.filter(r => v.includes(r)).length >= 2;
                     }
                 },
                 {
                     type: 'checklist',
-                    badge: 'Estilo de Jardín de Patio',
-                    title: 'Seguridad y microclima',
-                    instruction: 'En un patio urbano pequeño con muros altos, identifica las ventajas y precauciones necesarias para el diseño.',
+                    badge: 'Gestión Profesional',
+                    title: 'Elaboración de Cotizaciones Corporativas',
+                    instruction: 'Identifica los factores clave al preparar una propuesta económica para una empresa.',
                     items: [
-                        { text: 'Protección frente a ataques y elementos;', correct: true },
-                        { text: 'Microclima moderado para plantas jóvenes;', correct: true },
-                        { text: 'Problemas de remolinos de viento en muros sólidos;', correct: true },
-                        { text: 'Uso de grandes árboles de primera magnitud.', correct: false }
+                        { text: 'Ganancia esperada', correct: true },
+                        { text: 'Gastos de ejecución', correct: true },
+                        { text: 'Color estacional de las flores', correct: false },
+                        { text: 'Tiempo de trabajo', correct: true }
                     ].sort(() => Math.random() - 0.5),
-                    tutor: 'Considera el aislamiento térmico y los efectos físicos del viento en espacios cerrados.',
-                    explanation: 'Los <strong>muros</strong> del <strong>patio</strong> ofrecen un <strong>microclima</strong> protegido, aunque pueden generar remolinos de viento problemáticos.'
+                    tutor: 'Piensa en los componentes financieros y de recursos humanos que aseguran la viabilidad del proyecto.',
+                    explanation: 'La cotización debe incluir los <strong>gastos</strong>, el <strong>tiempo</strong> de obra y la <strong>ganancia</strong> profesional esperada.'
                 },
                 {
                     type: 'text',
-                    badge: 'Jardín Permanente',
-                    title: 'Ambientación para centros de salud',
-                    instruction: 'Analiza por qué un jardín permanente es la opción más apta para un hospital o centro de retiro.',
-                    tutor: 'Reflexiona sobre la función psicológica que cumplen los árboles y arbustos de gran magnitud.',
-                    explanation: 'El jardín <strong>permanente</strong> brinda una sensación de <strong>paz</strong> y <strong>descanso</strong> ideal para la <strong>contemplación</strong> en hospitales.',
+                    badge: 'Seguridad en el Trabajo',
+                    title: 'Mantenimiento de Jardines Verticales',
+                    instruction: 'Determina el equipo necesario para realizar tareas de poda en una estructura de altura.',
+                    tutor: 'Busca los implementos destinados a la protección del operario en situaciones de riesgo.',
+                    explanation: 'Se requiere el uso de <strong>arnés</strong> y kits de <strong>seguridad</strong> para realizar trabajos de poda en <strong>altura</strong>.',
                     validation: (raw) => {
                         const v = normalizar(raw);
-                        const roots = ['permanent', 'descans', 'paz', 'contemplac', 'jardin', 'brind', 'sensac', 'ideal', 'hospital', 'salud'];
+                        const roots = ['arnes', 'altur', 'segurid', 'requier', 'us', 'kit', 'realizar', 'trabaj', 'pod', 'estructur'];
                         return roots.filter(r => v.includes(r)).length >= 2;
                     }
                 },
                 {
                     type: 'traffic',
-                    badge: 'Tipos de Jardines',
-                    title: 'Convivencia en cascos de estancia',
-                    instruction: 'Marca afirmaciones correctas sobre la relación entre jardines fugaces y permanentes en grandes extensiones.',
+                    badge: 'Diseño Ergonómico',
+                    title: 'Funcionalidad de las Zonas de Estar',
+                    instruction: 'Marca afirmaciones correctas sobre las dimensiones mínimas para garantizar el confort.',
                     items: [
-                        { text: 'En un casco de estancia, el paisaje de árboles constituye el jardín permanente.', color: 'green' },
-                        { text: 'Las herbáceas y arbustos pequeños forman el jardín fugaz en este escenario.', color: 'green' },
-                        { text: 'El jardín permanente debe ser pequeño para apreciar el cambio estacional.', color: 'red' },
-                        { text: 'Los plantines son la base del fondo en un jardín urbano.', color: 'red' }
+                        { text: 'Una terraza debe medir al menos 3,6 x 3,6 m para una mesa y cuatro sillas.', color: 'green' },
+                        { text: 'Los senderos de mantenimiento pueden tener un ancho mínimo de 30 cm.', color: 'red' },
+                        { text: 'Los asientos incorporados al jardín deben tener una altura de 45 cm.', color: 'green' },
+                        { text: 'Las rampas no deben superar una pendiente de 1:10 por seguridad.', color: 'green' }
                     ].sort(() => Math.random() - 0.5),
-                    tutor: 'Observa el esquema de visualización de los jardines en el manual.',
-                    explanation: 'En estancias, los <strong>árboles</strong> son el jardín <strong>permanente</strong>, mientras que herbáceas y arbustos conforman el <strong>fugaz</strong>.'
+                    tutor: 'Asegúrate de que cada espacio cumpla ergonómicamente con su función asignada.',
+                    explanation: 'El diseño ergonómico exige <strong>dimensiones</strong> mínimas en la <strong>terraza</strong> y <strong>asientos</strong> para garantizar la funcionalidad del jardín.'
                 }
             ],
             practica: [
                 {
                     type: 'checklist',
-                    badge: 'Competencia Profesional',
-                    title: 'Variables del análisis inicial',
-                    instruction: 'Identifica los tres análisis fundamentales que debe realizar un diseñador antes de conformar un espacio.',
+                    badge: 'Relevamiento de Campo',
+                    title: 'Equipo de medición en terreno',
+                    instruction: 'Selecciona los instrumentos necesarios para realizar un bosquejo y toma de medidas del lugar.',
                     items: [
-                        { text: 'Análisis Físico;', correct: true },
-                        { text: 'Análisis Funcional;', correct: true },
-                        { text: 'Necesidades del Cliente.', correct: true },
-                        { text: 'Análisis Histórico-Religioso.', correct: false }
+                        { text: 'Cinta métrica de 30m', correct: true },
+                        { text: 'Ovillo de hilo', correct: true },
+                        { text: 'Brochetas o pasadores de metal', correct: true },
+                        { text: 'Cañas de bambú', correct: true },
+                        { text: 'Compás', correct: true }
                     ].sort(() => Math.random() - 0.5),
-                    tutor: 'Estas variables permiten encontrar la solución de diseño adecuada tras desarrollar la capacidad de observación.',
-                    explanation: 'Para conformar un espacio, el diseñador analiza lo <strong>físico</strong>, lo <strong>funcional</strong> y las <strong>necesidades</strong> del cliente.'
+                    tutor: 'Revisa la Preparación para la elaboración del bosquejo del lugar.',
+                    explanation: 'Para medir el terreno se requiere una <strong>cinta</strong> métrica, <strong>hilo</strong>, <strong>cañas</strong> de bambú y <strong>brochetas</strong> metálicas para fijar puntos.'
                 },
                 {
                     type: 'text',
-                    badge: 'Elementos de Diseño',
-                    title: 'Construcción de rampas',
-                    instruction: 'Describe las condiciones necesarias para optar por la construcción de una rampa en lugar de escalones.',
-                    tutor: 'Evalúa la relación entre la inclinación del terreno y la superficie disponible.',
-                    explanation: 'Es más <strong>fácil</strong> construir una <strong>rampa</strong> si la <strong>pendiente</strong> no es pronunciada, pero requiere mayor <strong>espacio</strong>.',
+                    badge: 'Dibujo Técnico',
+                    title: 'Pasos para el dibujo a escala',
+                    instruction: 'Describi el procedimiento inicial para trasladar la información del bosquejo a un dibujo a escala sobre papel de calco.',
+                    tutor: 'Piensa en cómo se fijan las hojas y qué tipo de graduación de grafito se utiliza para la precisión.',
+                    explanation: 'Se debe fijar el <strong>papel</strong> de dibujo y colocar encima el <strong>calco</strong>, trabajando con <strong>lápiz</strong> 2H para asegurar la exactitud.',
                     validation: (raw) => {
                         const v = normalizar(raw);
-                        const roots = ['ramp', 'pendient', 'espaci', 'facil', 'construir', 'si', 'pronunciad', 'requier', 'mayor', 'terren'];
+                        const roots = ['calc', 'papel', 'lapiz', 'deb', 'fijar', 'dibuj', 'colocar', 'encim', 'trabajand', '2h', 'asegurar', 'exactitud'];
                         return roots.filter(r => v.includes(r)).length >= 2;
                     }
                 },
                 {
                     type: 'blanks',
                     anyOrder: false,
-                    badge: 'Jardín Permanente',
-                    title: 'Estrategia de plantación',
-                    instruction: 'Completar la frase<br><br>Para imitar la naturaleza, es preferible elegir pocas ___ y varios ___ de cada tipo, evitando crear un ___ de especies.',
-                    blanks: ['especies', 'ejemplares', 'muestrario'],
-                    tutor: 'La reproducción natural se ve favorecida por la diseminación de semillas en grupos.',
-                    explanation: 'Se deben usar varios <strong>ejemplares</strong> de pocas <strong>especies</strong> para evitar un <strong>muestrario</strong> artificial.'
+                    badge: 'Escalas de Representación',
+                    title: 'Selección de la escala adecuada',
+                    instruction: 'Completa la frase sobre el uso de escalas según el tamaño del jardín.<br><br>Se utiliza una escala de _____ para jardines de tamaño medio a grande, mientras que la escala _____ es útil para detalles de vegetación.',
+                    blanks: ['1:100', '1:50'],
+                    tutor: 'Busca las recomendaciones técnicas para la exposición de planos y detalles.',
+                    explanation: 'La escala <strong>1:100</strong> se aplica a jardines grandes y la <strong>1:50</strong> permite graficar detalles de vegetación con mayor precisión.'
                 },
                 {
                     type: 'traffic',
-                    badge: 'Mantenimiento',
-                    title: 'Frecuencia según el tipo de jardín',
-                    instruction: 'Marca afirmaciones correctas sobre el cuidado de los espacios verdes.',
+                    badge: 'Técnicas de Medición',
+                    title: 'Triangulación y ordenadas',
+                    instruction: 'Marca afirmaciones correctas sobre los métodos para localizar elementos en el plano.',
                     items: [
-                        { text: 'El jardín permanente prácticamente no necesita mantenimiento si la especie es adecuada.', color: 'green' },
-                        { text: 'El mantenimiento del jardín fugaz es casi constante.', color: 'green' },
-                        { text: 'El jardín fugaz se transforma en tierra arada si se deja estar.', color: 'green' },
-                        { text: 'Las podas formativas son el principal trabajo en un jardín de plantines.', color: 'red' }
+                        { text: 'La triangulación permite localizar elementos de posición libre midiendo desde dos puntos conocidos.', color: 'green' },
+                        { text: 'Las ordenadas se utilizan para registrar la forma general de elementos curvos.', color: 'green' },
+                        { text: 'El punto donde se cortan dos arcos en el plano no tiene relación con la posición del objeto.', color: 'red' },
+                        { text: 'Las ordenadas se toman en intervalos regulares, por ejemplo, cada un metro.', color: 'green' }
                     ].sort(() => Math.random() - 0.5),
-                    tutor: 'Compara los requerimientos de árboles y arbustos frente a los de flores estacionales.',
-                    explanation: 'El jardín <strong>permanente</strong> requiere poco <strong>mantenimiento</strong>, mientras que el <strong>fugaz</strong> exige atención <strong>constante</strong>.'
+                    tutor: 'Utiliza la triangulación para objetos fijos y las ordenadas para definir curvas de macizos o muros.',
+                    explanation: 'La <strong>triangulación</strong> localiza objetos desde dos puntos y las <strong>ordenadas</strong> definen curvas mediante medidas en intervalos regulares.'
                 },
                 {
                     type: 'text',
-                    badge: 'Estructuras Vegetales',
-                    title: 'Ejecución del meandro formal',
-                    instruction: 'Detalla el procedimiento técnico para romper la linealidad de un seto perimetral largo.',
-                    tutor: 'Busca el concepto que utiliza rellenos de plantas para crear dinamismo.',
-                    explanation: 'El <strong>meandro</strong> formal rompe la <strong>longitud</strong> del <strong>seto</strong> creando un <strong>ritmo</strong> visual mediante rellenos.',
+                    badge: 'Geometría del Paisaje',
+                    title: 'Medición de curvas (Ordenadas)',
+                    instruction: 'Explica cómo se aplica técnicamente la técnica de "ordenadas" para trazar un muro redondeado.',
+                    tutor: 'Piensa en la relación entre el hilo guía y el límite que se desea reproducir.',
+                    explanation: 'Se mide en <strong>ángulos</strong> de sentido <strong>recto</strong> desde el hilo al límite en <strong>intervalos</strong> de 1m para reproducir la curva.',
                     validation: (raw) => {
                         const v = normalizar(raw);
-                        const roots = ['meandr', 'set', 'ritm', 'longitud', 'formal', 'romp', 'creand', 'visual', 'mediant', 'rellen'];
+                        const roots = ['interval', 'rect', 'angul', 'mid', 'sentid', 'desd', 'hil', 'limit', '1m', 'reproducir', 'curv'];
                         return roots.filter(r => v.includes(r)).length >= 2;
                     }
                 },
                 {
                     type: 'checklist',
-                    badge: 'Elementos de Diseño',
-                    title: 'Pasos para construir un estanque',
-                    instruction: 'Selecciona las acciones correctas para integrar una superficie de agua natural al paisaje.',
+                    badge: 'Planificación Botánica',
+                    title: 'Secuencia del plano de plantación',
+                    instruction: 'Identifica el orden correcto en el que deben incorporarse las especies al diseño según su jerarquía.',
                     items: [
-                        { text: 'Adaptar la forma al espíritu de la región;', correct: true },
-                        { text: 'Añadir plantas para distintas profundidades;', correct: true },
-                        { text: 'Crear una ilusión de curso de agua;', correct: true },
-                        { text: 'Usar azulejos barnizados de colores brillantes.', correct: false }
+                        { text: 'Árbitros y arbustos (estructurales)', correct: true },
+                        { text: 'Plantas cobertoras', correct: true },
+                        { text: 'Vivaces, anuales y bulbosas', correct: true },
+                        { text: 'Herramientas de mantenimiento', correct: false }
                     ].sort(() => Math.random() - 0.5),
-                    tutor: 'La clave está en la naturalidad del perímetro y la adecuación biológica.',
-                    explanation: 'Un <strong>estanque</strong> exitoso respeta el espíritu de la <strong>región</strong> y crea la ilusión de un <strong>curso</strong> de agua.'
+                    tutor: 'Comienza con el marco de la plantación y termine con los detalles de floración.',
+                    explanation: 'El plano inicia con <strong>árboles</strong> y <strong>arbustos</strong>, sigue con <strong>cobertoras</strong> y finaliza con <strong>vivaces</strong> y <strong>anuales</strong>.'
                 },
                 {
                     type: 'text',
-                    badge: 'Tensión Espacial',
-                    title: 'Neutralización de ángulos rectos',
-                    instruction: 'Explica la técnica para suavizar un cambio de dirección brusco dictado por la arquitectura del jardín.',
-                    tutor: 'Recuerda que la naturaleza vegetal carece de formas ortogonales estrictas en su movimiento.',
-                    explanation: 'Se usa una <strong>planta</strong> para ocultar los <strong>ángulos</strong> rectos e <strong>imitar</strong> el movimiento suave de la <strong>naturaleza</strong>.',
+                    badge: 'Gestión de Obra',
+                    title: 'Evaluación técnica de costes',
+                    instruction: 'Detalla la regla general para comparar el coste de materiales de pavimentación según su origen.',
+                    tutor: 'Compara materiales como el granito o la piedra frente al hormigón o el asfalto.',
+                    explanation: 'Todo pavimento <strong>natural</strong> resulta más caro que el <strong>construido</strong> por el <strong>hombre</strong> como las losetas de hormigón.',
                     validation: (raw) => {
                         const v = normalizar(raw);
-                        const roots = ['angul', 'plant', 'imitar', 'naturalez', 'usa', 'ocultar', 'rect', 'movimient', 'suav', 'suaviz'];
+                        const roots = ['natural', 'construid', 'hombr', 'tod', 'paviment', 'result', 'mas', 'car', 'loset', 'hormigon'];
                         return roots.filter(r => v.includes(r)).length >= 2;
                     }
                 },
                 {
                     type: 'traffic',
-                    badge: 'Texturas',
-                    title: 'Mezcla de materiales en superficies duras',
-                    instruction: 'Marca afirmaciones correctas sobre el uso de materiales autóctonos.',
+                    badge: 'Diseño Ergonómico',
+                    title: 'Dimensiones funcionales mínimas',
+                    instruction: 'Marca afirmaciones correctas sobre las medidas necesarias para la funcionalidad del jardín.',
                     items: [
-                        { text: 'Lo autóctono es lo que mejor queda y lo más barato.', color: 'green' },
-                        { text: 'La piedra del lugar siempre tendrá relación de color con el suelo.', color: 'green' },
-                        { text: 'Se deben evitar mezclar ladrillo, piedra y teja en un mismo camino.', color: 'red' },
-                        { text: 'Las piedras redondeadas provocan un efecto de paisaje irregular afilado.', color: 'red' }
+                        { text: 'El tamaño mínimo para una terraza funcional es de 3,6 x 3,6 m.', color: 'green' },
+                        { text: 'Los senderos de mantenimiento deben tener un ancho mínimo de 60 cm.', color: 'green' },
+                        { text: 'Las rampas pueden tener una pendiente de 1:5 para facilitar el manejo de carretillas.', color: 'red' },
+                        { text: 'Los asientos incorporados deben tener una altura aproximada de 45 cm.', color: 'green' }
                     ].sort(() => Math.random() - 0.5),
-                    tutor: 'Revisa la relación entre el suelo de superficie y el subsuelo.',
-                    explanation: 'Los materiales <strong>autóctonos</strong> son económicos y mantienen la relación de <strong>color</strong> con el <strong>suelo</strong> original.'
+                    tutor: 'Asegúrate de que los espacios permitan el movimiento cómodo de personas y maquinaria.',
+                    explanation: 'Una <strong>terraza</strong> requiere al menos 3,6m y los <strong>senderos</strong> 60cm para garantizar la funcionalidad y el tránsito.'
                 },
                 {
                     type: 'text',
-                    badge: 'Jardín Culinario',
-                    title: 'Uso de parterres para hierbas',
-                    instruction: 'Describe la utilidad práctica de emplear divisiones o parterres en un jardín de hierbas aromáticas.',
-                    tutor: 'Considera el crecimiento de las raíces y la cercanía a la cocina.',
-                    explanation: 'El <strong>parterre</strong> con <strong>divisiones</strong> ayuda a controlar sistemas <strong>radicales</strong> extensos y facilita el <strong>acceso</strong>.',
+                    badge: 'Densidad de Plantación',
+                    title: 'Cálculo del espacio por planta',
+                    instruction: 'Explica cómo determinar técnicamente la cantidad de ejemplares a colocar en el plano para evitar la sobreplantación.',
+                    tutor: 'Utilice catálogos o enciclopedias para verificar las dimensiones finales de la especie.',
+                    explanation: 'Se debe considerar la <strong>altura</strong> y el <strong>desarrollo</strong> de escala <strong>máxima</strong> de la planta para no malgastar dinero.',
                     validation: (raw) => {
                         const v = normalizar(raw);
-                        const roots = ['parterr', 'divis', 'radical', 'acces', 'ayud', 'controlar', 'sistem', 'extens', 'facilit', 'hierb'];
+                        const roots = ['altur', 'maxim', 'desarroll', 'deb', 'considerar', 'escal', 'plant', 'malgastar', 'diner', 'ejemplar'];
                         return roots.filter(r => v.includes(r)).length >= 2;
                     }
                 },
                 {
                     type: 'checklist',
-                    badge: 'Estilo Rústico',
-                    title: 'Selección de mobiliario y recipientes',
-                    instruction: 'Identifica los elementos adecuados para decorar un patio o galería bajo la premisa de la armonía rústica.',
+                    badge: 'Instrumental Técnico',
+                    title: 'Herramientas para el plano estructural',
+                    instruction: 'Selecciona los útiles de dibujo necesarios para elaborar un plano final de precisión.',
                     items: [
-                        { text: 'Objetos en desuso viejos o antiguos;', correct: true },
-                        { text: 'Muebles de madera, piedra o metal;', correct: true },
-                        { text: 'Líneas rectas y paralelas marcadas;', correct: false },
-                        { text: 'Uso de líquenes en la madera.', correct: true }
+                        { text: 'Escalímetro', correct: true },
+                        { text: 'Escuadras', correct: true },
+                        { text: 'Compás', correct: true },
+                        { text: 'Lápiz 2H', correct: true },
+                        { text: 'Papel de calco', correct: true }
                     ].sort(() => Math.random() - 0.5),
-                    tutor: 'Busca materiales que parezcan gastados o curtidos por la intemperie.',
-                    explanation: 'El mobiliario <strong>rústico</strong> emplea materiales naturales <strong>gastados</strong> y objetos <strong>antiguos</strong> con <strong>líquenes</strong>.'
+                    tutor: 'Revisa el equipo necesario para el dibujo a escala y la toma de medidas.',
+                    explanation: 'Se requiere <strong>escalímetro</strong>, <strong>escuadras</strong>, <strong>compás</strong> y <strong>lápiz</strong> 2H para realizar un plano estructural exacto sobre <strong>calco</strong>.'
                 }
             ]
         };
